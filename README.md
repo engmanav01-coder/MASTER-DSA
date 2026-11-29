@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/engmanav01-coder/100days-dsa/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/engmanav01-coder/100days-dsa/tree/master/0234-palindrome-linked-list) |
 ## Hash Table
 |  |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/engmanav01-coder/100days-dsa/tree/master/0020-valid-parentheses) |
 | [0344-reverse-string](https://github.com/engmanav01-coder/100days-dsa/tree/master/0344-reverse-string) |
 ## Tree
 |  |
@@ -113,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/engmanav01-coder/100days-dsa/tree/master/0102-binary-tree-level-order-traversal) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/engmanav01-coder/100days-dsa/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
