@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/engmanav01-coder/100days-dsa/tree/master/0004-median-of-two-sorted-arrays) |
 | [0075-sort-colors](https://github.com/engmanav01-coder/100days-dsa/tree/master/0075-sort-colors) |
+| [0496-next-greater-element-i](https://github.com/engmanav01-coder/100days-dsa/tree/master/0496-next-greater-element-i) |
 | [0918-maximum-sum-circular-subarray](https://github.com/engmanav01-coder/100days-dsa/tree/master/0918-maximum-sum-circular-subarray) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/engmanav01-coder/100days-dsa/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [2226-maximum-candies-allocated-to-k-children](https://github.com/engmanav01-coder/100days-dsa/tree/master/2226-maximum-candies-allocated-to-k-children) |
@@ -88,11 +89,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/engmanav01-coder/100days-dsa/tree/master/0020-valid-parentheses) |
 | [0234-palindrome-linked-list](https://github.com/engmanav01-coder/100days-dsa/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/engmanav01-coder/100days-dsa/tree/master/0496-next-greater-element-i) |
 ## Hash Table
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/engmanav01-coder/100days-dsa/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/engmanav01-coder/100days-dsa/tree/master/0142-linked-list-cycle-ii) |
+| [0496-next-greater-element-i](https://github.com/engmanav01-coder/100days-dsa/tree/master/0496-next-greater-element-i) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -119,4 +122,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/engmanav01-coder/100days-dsa/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/engmanav01-coder/100days-dsa/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
